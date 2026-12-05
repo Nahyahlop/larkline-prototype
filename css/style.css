@@ -665,14 +665,16 @@ button:hover > .arrow { transform: translateX(var(--size-4)); }
 }
 .step-number { font-family: var(--heading-font); }
 
-.sold-strip {
+.sold {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
   align-items: center;
-  border-top-width: var(--size-1);
-  border-top-style: solid;
-  border-top-color: var(--primary-light-3);
+  column-gap: var(--size-96);
+  row-gap: var(--size-40);
 }
+.sold-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); list-style: none; }
+.sold-card .home-media img { aspect-ratio: 4 / 3; filter: saturate(0.8); }
+.sold-card:hover .home-name { color: var(--primary-brand-1); }
 
 /* ---------- Featured home ---------- */
 .featured {
@@ -1390,7 +1392,7 @@ button:hover > .arrow { transform: translateX(var(--size-4)); }
   .property-body,
   .area-split,
   .seller-band,
-  .sold-strip { grid-template-columns: minmax(0, 1fr); }
+  .sold { grid-template-columns: minmax(0, 1fr); }
 
   .steps { grid-template-columns: minmax(0, 1fr); }
   .steps::before,
@@ -1424,43 +1426,31 @@ button:hover > .arrow { transform: translateX(var(--size-4)); }
   .property-head { grid-template-columns: minmax(0, 1fr); }
 }
 
-/* Horizontal scroll rows on small screens */
+/* Small screens: no sideways scrolling, everything stacks in the page */
 @media (max-width: 720px) {
   .homes-grid,
-  .agents,
-  .journal,
-  .more-homes {
-    display: grid;
-    grid-auto-flow: column;
-    grid-template-columns: none;
-    grid-auto-columns: 72%;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scrollbar-width: none;
-    margin-left: -5.5%;
-    margin-right: -5.5%;
-    padding-left: 5.5%;
-    padding-right: 5.5%;
-    scroll-padding-left: 5.5%;
-  }
-  .homes-grid::-webkit-scrollbar,
-  .agents::-webkit-scrollbar,
-  .more-homes::-webkit-scrollbar { display: none; }
-  .home-card,
-  .agent,
-  .more-homes > li { scroll-snap-align: start; }
+  .more-homes,
+  .agents { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .agent-actions { flex-wrap: wrap; }
 
-  .carousel-controls { display: none; }
-  .journal { scroll-behavior: auto; }
-
-  .hero-stats {
-    grid-template-columns: none;
-    grid-auto-flow: column;
-    grid-auto-columns: 42%;
-    overflow-x: auto;
-    scrollbar-width: none;
+  /* Journal: a simple list of rows, photo on the left */
+  .carousel-controls,
+  .carousel-dots { display: none; }
+  .journal {
+    grid-auto-flow: row;
+    grid-auto-columns: auto;
+    grid-template-columns: minmax(0, 1fr);
+    overflow: visible;
+    scroll-snap-type: none;
   }
-  .hero-stats::-webkit-scrollbar { display: none; }
+  .journal .zoom-link { flex-direction: row; align-items: center; }
+  .journal .zoom-media { flex: 0 0 38%; }
+  .journal .zoom-media img { aspect-ratio: 1 / 1; }
+
+  .hero-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+  /* Town sign: taller crop so it doesn't read as a thin strip */
+  .town-band img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 20% center; }
   .archive-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .archive-filters,
   .help-band,
