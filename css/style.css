@@ -1429,9 +1429,8 @@ button:hover > .arrow { transform: translateX(var(--size-4)); }
 /* Small screens: no sideways scrolling, everything stacks in the page */
 @media (max-width: 720px) {
   .homes-grid,
-  .more-homes,
-  .agents { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .agent-actions { flex-wrap: wrap; }
+  .more-homes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .agents { grid-template-columns: minmax(0, 1fr); row-gap: var(--size-48); }
 
   /* Journal: a simple list of rows, photo on the left */
   .carousel-controls,
