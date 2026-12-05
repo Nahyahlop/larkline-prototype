@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Larkline Estates · Sell or buy a home in Miami Lakes</title>
+  <meta name="description" content="Larkline Estates is a small Miami Lakes real estate agency. One agent stays with you from the first coffee to the closing. Ask what your home is worth.">
+  <link rel="icon" href="images/larkline-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Icon sprite -->
+<svg width="0" height="0" class="sprite" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 4h3l1.5 4-2 1.5a11 11 0 0 0 7 7l1.5-2 4 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M4 20l1.3-3.9A8 8 0 1 1 8 19l-4 1z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2L9 9.5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M3.5 6.5L12 13l8.5-6.5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-condo" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 42V8h24v34M8 42h32M18 14h4M26 14h4M18 21h4M26 21h4M18 28h4M26 28h4M21 42v-7h6v7"/></symbol>
+  <symbol id="i-town" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M6 42V20l9-8 9 8 9-8 9 8v22M6 42h36M24 20v22M12 42v-8h6v8M30 42v-8h6v8M13 24h4M31 24h4"/></symbol>
+  <symbol id="i-house" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M6 22L24 7l18 15M10 19v23h28V19M20 42V31h8v11M4 42h40M30 9v5"/></symbol>
+</svg>
+
+<a class="skip-link btn-solid" href="#main">Skip to content</a>
+
+<!-- ============ Header (transparent over the hero photo) ============ -->
+<header class="site-header-over boxed-l pad-tb-16 flex-row flex-align-center flex-justify-between gap-24">
+  <a class="logo-link" href="index.html" aria-label="Larkline Estates, home">
+    <img class="logo logo-on-photo" src="images/larkline-logo-light.svg" alt="Larkline Estates, Miami Lakes" width="226" height="40">
+    <img class="logo logo-on-solid" src="images/larkline-logo.svg" alt="" width="226" height="40">
+  </a>
+  <input class="nav-toggle-input" type="checkbox" id="nav-toggle" aria-label="Open menu">
+  <label class="nav-toggle" for="nav-toggle" aria-hidden="true"><span class="nav-toggle-lines"></span></label>
+  <nav class="site-nav" aria-label="Main">
+    <ul class="nav-links">
+      <li><a class="nav-link" href="homes.html">Homes</a></li>
+      <li><a class="nav-link" href="#neighborhoods">Neighborhoods</a></li>
+      <li><a class="nav-link" href="#agents">Agents</a></li>
+      <li><a class="nav-link" href="#journal">Journal</a></li>
+    </ul>
+    <a class="btn-solid btn-arrow" href="#valuation">What's my home worth?</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ============ Hero ============ -->
+  <section class="hero boxed-l body-on-dark" aria-labelledby="hero-title">
+    <img class="hero-bg" src="https://images.unsplash.com/photo-1555636222-cae831e670b3?auto=format&fit=crop&w=2400&q=75" alt="A quiet residential street with palm trees, lawns and single-story homes" width="2400" height="1600" fetchpriority="high">
+    <div class="hero-inner flex-column gap-32 pad-tb-32">
+      <div class="hero-copy flex-column flex-justify-center gap-24">
+        <p class="sub-title subtitle-on-dark eyebrow-line rise">A small, sales-only agency on Main Street, Miami Lakes</p>
+        <h1 id="hero-title" class="title-1 heading-on-dark hero-title rise rise-2">Sell your home with one agent who knows your street</h1>
+        <p class="body-l hero-intro rise rise-2">We take on fewer clients on purpose. The agent you meet over coffee is the one who prices your home, shows it and sits next to you at the closing.</p>
+        <div class="flex-row flex-wrap flex-align-center gap-24 rise rise-3">
+          <a class="btn-solid btn-arrow" href="#valuation">Ask what your home is worth</a>
+          <a class="text-link heading-on-dark" href="homes.html">Browse our homes</a>
+        </div>
+      </div>
+
+      <ul class="hero-stats gap-24 pad-tb-24 rise rise-3" data-countup>
+        <li class="flex-column gap-4">
+          <span class="stat-figure title-5 heading-on-dark"><span class="count">9</span> years</span>
+          <span class="body-s detail-on-dark">selling homes in Miami Lakes</span>
+        </li>
+        <li class="flex-column gap-4">
+          <span class="stat-figure title-5 heading-on-dark"><span class="count">1</span> agent</span>
+          <span class="body-s detail-on-dark">from the first coffee to the closing</span>
+        </li>
+        <li class="flex-column gap-4">
+          <span class="stat-figure title-5 heading-on-dark"><span class="count">12</span> neighborhoods</span>
+          <span class="body-s detail-on-dark">each with an agent who knows its streets</span>
+        </li>
+        <li class="flex-column gap-4">
+          <span class="stat-figure title-5 heading-on-dark"><span class="count">4</span> agents</span>
+          <span class="body-s detail-on-dark">you can call or message directly</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ Why Larkline ============ -->
+  <section class="bg-light-1 boxed-l pad-tb-96" aria-labelledby="why-title">
+    <div class="story">
+      <figure class="story-media reveal">
+        <img class="rounded-l" src="images/larkline-office-plaza.jpg" alt="Two Larkline agents looking over a listing in their sunlit office beside the plaza" width="1536" height="1024" loading="lazy">
+        <figcaption class="media-caption body-s detail-on-light">Our office on Main Street, Miami Lakes</figcaption>
+      </figure>
+      <div class="flex-column gap-24 reveal">
+        <p class="sub-title subtitle-on-light eyebrow-line">Why Larkline</p>
+        <h2 id="why-title" class="title-3 heading-on-light">At a big agency you get passed around. Here, one agent stays with you.</h2>
+        <blockquote class="flex-column gap-16 story-quote">
+          <p class="body-l body-on-light">"I left a big firm because clients were passed from desk to desk. So we stay small on purpose: four agents, each with a few neighborhoods, and fewer clients so we can really guide them."</p>
+          <footer class="flex-column gap-4">
+            <span class="signature heading-on-light">Claire Morgan</span>
+            <span class="body-s detail-on-light">Founder and managing director</span>
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Selling ============ -->
+  <section class="bg-light-2 boxed-m pad-tb-96 flex-column gap-40" aria-labelledby="selling-title">
+    <div class="section-head flex-column gap-16">
+      <p class="sub-title subtitle-on-light eyebrow-line">Selling with Larkline</p>
+      <h2 id="selling-title" class="title-3 heading-on-light section-title">Three steps, one agent, no hand-offs</h2>
+      <p class="body-l body-on-light">Most of our work is helping homeowners sell. This is what you can expect when you ask us what your home is worth.</p>
+    </div>
+
+    <ol class="steps gap-32 pad-tb-24">
+      <li class="step flex-column gap-12 reveal">
+        <span class="step-number title-6 subtitle-on-light">01</span>
+        <h3 class="title-5 heading-on-light">Coffee and a walk-through</h3>
+        <p class="body-m body-on-light">Your agent comes by, sees what makes your home special and listens to your plans and timing.</p>
+      </li>
+      <li class="step flex-column gap-12 reveal">
+        <span class="step-number title-6 subtitle-on-light">02</span>
+        <h3 class="title-5 heading-on-light">An honest price from your street</h3>
+        <p class="body-m body-on-light">Not an average for all of Miami-Dade, but what similar homes around the corner sold for recently.</p>
+      </li>
+      <li class="step flex-column gap-12 reveal">
+        <span class="step-number title-6 subtitle-on-light">03</span>
+        <h3 class="title-5 heading-on-light">The same person until the keys change hands</h3>
+        <p class="body-m body-on-light">The agent who prices your home also prepares the listing, shows it, negotiates and sits beside you at the closing.</p>
+      </li>
+    </ol>
+
+    <div class="sold-strip pad-tb-32 gap-24">
+      <p class="body-m body-on-light">Recently sold by our agents: the <a class="text-link link-on-light" href="homes.html">Lake Martha Retreat</a> on Rosewood Rd and the <a class="text-link link-on-light" href="homes.html">Lake Hilda Villa</a> near NW 67th Ave.</p>
+      <a class="btn-solid btn-arrow" href="#valuation">Ask what your home is worth</a>
+    </div>
+  </section>
+
+  <!-- ============ Featured home ============ -->
+  <section class="bg-light-1 boxed-l pad-tb-96 flex-column gap-40" aria-labelledby="featured-title">
+    <p class="sub-title subtitle-on-light eyebrow-line">Featured home</p>
+    <div class="featured">
+      <a class="featured-media rounded-l zoom-link" href="property.html" tabindex="-1" aria-hidden="true">
+        <img src="images/featured-loch-lomond-classic.jpg" alt="" width="1578" height="931" loading="lazy">
+      </a>
+      <div class="featured-info card shadow-l pad-40 flex-column gap-20 reveal">
+        <span class="badge-1 self-start">For sale · Loch Lomond</span>
+        <h2 id="featured-title" class="title-4 heading-on-light">Loch Lomond Classic</h2>
+        <p class="price title-5 heading-on-light">$995,000</p>
+        <ul class="facts body-s detail-on-light">
+          <li>3 beds</li><li>2 baths</li><li>1,850 sq ft</li>
+        </ul>
+        <p class="body-m body-on-light">A classic single-family home on Turnberry Dr, one of the quiet, green streets of Loch Lomond, a short drive from Main Street.</p>
+        <div class="flex-row flex-align-center flex-justify-between flex-wrap gap-16">
+          <span class="area-agent body-s detail-on-light">
+            <img class="avatar-s" src="images/agent-priya-nair-avatar.jpg" alt="" width="40" height="40" loading="lazy">
+            With Priya Nair
+          </span>
+          <a class="text-link link-on-light" href="property.html">See this home <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Homes ============ -->
+  <section id="homes" class="bg-light-1 boxed-l pad-tb-64 flex-column gap-40" aria-labelledby="homes-title">
+    <div class="section-head flex-column gap-16">
+      <p class="sub-title subtitle-on-light eyebrow-line">Our homes</p>
+      <h2 id="homes-title" class="title-3 heading-on-light section-title">A short list, and every home has its own agent</h2>
+      <p class="body-m body-on-light">Sold homes and homes under contract stay here for a while, so you can see what our agents have done.</p>
+      <ul class="status-summary" aria-label="Homes on our list right now">
+        <li class="status-pill"><span class="status-dot-sale" aria-hidden="true"></span><strong>8</strong> for sale</li>
+        <li class="status-pill"><span class="status-dot-contract" aria-hidden="true"></span><strong>2</strong> under contract</li>
+        <li class="status-pill"><span class="status-dot-sold" aria-hidden="true"></span><strong>2</strong> recently sold</li>
+      </ul>
+    </div>
+
+    <div class="flex-column gap-32">
+      <input class="filter-input" type="radio" name="home-filter" id="filter-all" checked>
+      <input class="filter-input" type="radio" name="home-filter" id="filter-single">
+      <input class="filter-input" type="radio" name="home-filter" id="filter-town">
+      <input class="filter-input" type="radio" name="home-filter" id="filter-condo">
+
+      <div class="filters" role="group" aria-label="Filter homes by type">
+        <label class="chip" for="filter-all">All homes<span class="chip-count">12</span></label>
+        <label class="chip" for="filter-single">Single-family<span class="chip-count">6</span></label>
+        <label class="chip" for="filter-town">Townhomes<span class="chip-count">3</span></label>
+        <label class="chip" for="filter-condo">Condos<span class="chip-count">3</span></label>
+      </div>
+
+      <ul class="homes-grid gap-24">
+        <li class="home-card" data-type="single" data-status="for-sale">
+          <a class="home-link" href="property.html">
+            <div class="home-media rounded-m"><span class="badge-2">For sale</span><img src="https://images.unsplash.com/photo-1693837851506-93d3d01d4f44?auto=format&fit=crop&w=800&h=1000&q=70" alt="Loch Lomond Classic, single-family home with palm trees" width="800" height="1000" loading="lazy"><img class="home-media-alt" src="https://images.unsplash.com/photo-1762529716215-afd7400d7bd4?auto=format&fit=crop&w=800&h=1000&q=70" alt="" width="800" height="1000" loading="lazy"></div>
+            <div class="flex-column gap-4">
+              <span class="sub-title subtitle-on-light">Loch Lomond</span>
+              <span class="home-name title-6 heading-on-light">Loch Lomond Classic</span>
+              <span class="body-s detail-on-light">3 beds · 2 baths · 1,850 sq ft</span>
+              <span class="body-m heading-on-light strong">$995,000</span>
+            </div>
+          </a>
+        </li>
+        <li class="home-card" data-type="town" data-status="for-sale">
+          <a class="home-link" href="property.html">
+            <div class="home-media rounded-m"><span class="badge-2">For sale</span><img src="https://images.unsplash.com/photo-1647579350687-d409523aabcc?auto=format&fit=crop&w=800&h=1000&q=70" alt="Main Street Townhome, two-story townhouse with balconies" width="800" height="1000" loading="lazy"><img class="home-media-alt" src="https://images.unsplash.com/photo-1789593847377-a0452ab3f3c9?auto=format&fit=crop&w=800&h=1000&q=70" alt="" width="800" height="1000" loading="lazy"></div>
+            <div class="flex-column gap-4">
+              <span class="sub-title subtitle-on-light">Main Street</span>
+              <span class="home-name title-6 heading-on-light">Main Street Townhome</span>
+              <span class="body-s detail-on-light">3 beds · 2 baths · 2,100 sq ft</span>
+              <span class="body-m heading-on-light strong">$675,000</span>
+            </div>
+          </a>
+        </li>
+        <li class="home-card" data-type="single" data-status="sold">
+          <a class="home-link" href="property.html">
+            <div class="home-media rounded-m"><span class="badge-3">Sold</span><img src="https://images.unsplash.com/photo-1578439297699-eb414262c2de?auto=format&fit=crop&w=800&h=1000&q=70" alt="Lake Martha Retreat, home by the water" width="800" height="1000" loading="lazy"><img class="home-media-alt" src="https://images.unsplash.com/photo-1762529716272-b316f61502e7?auto=format&fit=crop&w=800&h=1000&q=70" alt="" width="800" height="1000" loading="lazy"></div>
+            <div class="flex-column gap-4">
+              <span class="sub-title subtitle-on-light">Lake Martha</span>
+              <span class="home-name title-6 heading-on-light">Lake Martha Retreat</span>
+              <span class="body-s detail-on-light">2 beds · 2 baths · 1,900 sq ft</span>
+              <span class="body-m heading-on-light strong">$795,000</span>
+            </div>
+          </a>
+        </li>
+        <li class="home-card" data-type="condo" data-status="for-sale">
+          <a class="home-link" href="property.html">
+            <div class="home-media rounded-m"><span class="badge-2">For sale</span><img src="https://images.unsplash.com/photo-1714098208333-6317978f37b3?auto=format&fit=crop&w=800&h=1000&q=70" alt="Lake Patricia Condo, white low-rise building with palm trees" width="800" height="1000" loading="lazy"><img class="home-media-alt" src="https://images.unsplash.com/photo-1770414173168-f6c666501225?auto=format&fit=crop&w=800&h=1000&q=70" alt="" width="800" height="1000" loading="lazy"></div>
+            <div class="flex-column gap-4">
+              <span class="sub-title subtitle-on-light">Lake Patricia</span>
+              <span class="home-name title-6 heading-on-light">Lake Patricia Condo</span>
+              <span class="body-s detail-on-light">1 bed · 1 bath · 780 sq ft</span>
+              <span class="body-m heading-on-light strong">$245,000</span>
+            </div>
+          </a>
+        </li>
+        <li class="home-card" data-type="single" data-status="under-contract">
+          <a class="home-link" href="property.html">
+            <div class="home-media rounded-m"><span class="badge-4">Under contract</span><img src="https://images.unsplash.com/photo-1627317973631-39e09a7f5456?auto=format&fit=crop&w=800&h=1000&q=70" alt="Lake Elizabeth Residence, white house among green trees" width="800" height="1000" loading="lazy"><img class="home-media-alt" src="https://images.unsplash.com/photo-1788396408394-b8e46d19272c?auto=format&fit=crop&w=800&h=1000&q=70" alt="" width="800" height="1000" loading="lazy"></div>
+            <div class="flex-column gap-4">
+              <span class="sub-title subtitle-on-light">Lake Elizabeth</span>
+              <span class="home-name title-6 heading-on-light">Lake Elizabeth Residence</span>
+              <span class="body-s detail-on-light">2 beds · 2 baths · 1,400 sq ft</span>
+              <span class="body-m heading-on-light strong">$695,000</span>
+            </div>
+          </a>
+        </li>
+        <li class="home-card" data-type="town" data-status="sold">
+          <a class="home-link" href="property.html">
+            <div class="home-media rounded-m"><span class="badge-3">Sold</span><img src="https://images.unsplash.com/photo-1641780174495-9f59e61b17c8?auto=format&fit=crop&w=800&h=1000&q=70" alt="Lake Hilda Villa, white townhouses" width="800" height="1000" loading="lazy"><img class="home-media-alt" src="https://images.unsplash.com/photo-1618296498428-475b880e5b0a?auto=format&fit=crop&w=800&h=1000&q=70" alt="" width="800" height="1000" loading="lazy"></div>
+            <div class="flex-column gap-4">
+              <span class="sub-title subtitle-on-light">Lake Hilda</span>
+              <span class="home-name title-6 heading-on-light">Lake Hilda Villa</span>
+              <span class="body-s detail-on-light">2 beds · 1 bath · 1,100 sq ft</span>
+              <span class="body-m heading-on-light strong">$465,000</span>
+            </div>
+          </a>
+        </li>
+        <li class="home-card" data-type="town" data-status="for-sale">
+          <a class="home-link" href="property.html">
+            <div class="home-media rounded-m"><span class="badge-2">For sale</span><img src="https://images.unsplash.com/photo-1721835323466-f9ed937194cd?auto=format&fit=crop&w=800&h=1000&q=70" alt="Satori Residence, a row of white townhouses next to a green park" width="800" height="1000" loading="lazy"><img class="home-media-alt" src="https://images.unsplash.com/photo-1616047006789-b7af5afb8c20?auto=format&fit=crop&w=800&h=1000&q=70" alt="" width="800" height="1000" loading="lazy"></div>
+            <div class="flex-column gap-4">
+              <span class="sub-title subtitle-on-light">Satori</span>
+              <span class="home-name title-6 heading-on-light">Satori Residence</span>
+              <span class="body-s detail-on-light">2 beds · 2 baths · 1,250 sq ft</span>
+              <span class="body-m heading-on-light strong">$535,000</span>
+            </div>
+          </a>
+        </li>
+        <li class="home-card" data-type="condo" data-status="under-contract">
+          <a class="home-link" href="property.html">
+            <div class="home-media rounded-m"><span class="badge-4">Under contract</span><img src="https://images.unsplash.com/photo-1771031483427-8f1a01b9de0d?auto=format&fit=crop&w=800&h=1000&q=70" alt="Lake Katherine Condo, apartment building reflected in a calm lake" width="800" height="1000" loading="lazy"><img class="home-media-alt" src="https://images.unsplash.com/photo-1700884597572-45ea007196a8?auto=format&fit=crop&w=800&h=1000&q=70" alt="" width="800" height="1000" loading="lazy"></div>
+            <div class="flex-column gap-4">
+              <span class="sub-title subtitle-on-light">Lake Katherine</span>
+              <span class="home-name title-6 heading-on-light">Lake Katherine Condo</span>
+              <span class="body-s detail-on-light">1 bed · 1 bath · 850 sq ft</span>
+              <span class="body-m heading-on-light strong">$265,000</span>
+            </div>
+          </a>
+        </li>
+        <li class="home-card" data-type="single" data-status="for-sale">
+          <a class="home-link" href="property.html">
+            <div class="home-media rounded-m"><span class="badge-2">For sale</span><img src="https://images.unsplash.com/photo-1638630728487-1fda7239de23?auto=format&fit=crop&w=800&h=1000&q=70" alt="Graham West Home, large house with a pool and palm trees" width="800" height="1000" loading="lazy"><img class="home-media-alt" src="https://images.unsplash.com/photo-1791228753696-4ed74d67fcb0?auto=format&fit=crop&w=800&h=1000&q=70" alt="" width="800" height="1000" loading="lazy"></div>
+            <div class="flex-column gap-4">
+              <span class="sub-title subtitle-on-light">Graham West</span>
+              <span class="home-name title-6 heading-on-light">Graham West Home</span>
+              <span class="body-s detail-on-light">5 beds · 3 baths · 3,600 sq ft</span>
+              <span class="body-m heading-on-light strong">$1,495,000</span>
+            </div>
+          </a>
+        </li>
+        <li class="home-card" data-type="single" data-status="for-sale">
+          <a class="home-link" href="property.html">
+            <div class="home-media rounded-m"><span class="badge-2">For sale</span><img src="https://images.unsplash.com/photo-1761418022097-621b807bea0f?auto=format&fit=crop&w=800&h=1000&q=70" alt="Royal Oaks Residence, white stucco house with palm trees and garden" width="800" height="1000" loading="lazy"><img class="home-media-alt" src="https://images.unsplash.com/photo-1762529716215-afd7400d7bd4?auto=format&fit=crop&w=800&h=1000&q=70" alt="" width="800" height="1000" loading="lazy"></div>
+            <div class="flex-column gap-4">
+              <span class="sub-title subtitle-on-light">Royal Oaks</span>
+              <span class="home-name title-6 heading-on-light">Royal Oaks Residence</span>
+              <span class="body-s detail-on-light">4 beds · 4 baths · 3,200 sq ft</span>
+              <span class="body-m heading-on-light strong">$1,350,000</span>
+            </div>
+          </a>
+        </li>
+        <li class="home-card" data-type="single" data-status="for-sale">
+          <a class="home-link" href="property.html">
+            <div class="home-media rounded-m"><span class="badge-2">For sale</span><img src="https://images.unsplash.com/photo-1734381077421-01a348085a4c?auto=format&fit=crop&w=800&h=1000&q=70" alt="Silvercrest Lake Residence, palm-lined driveway leading to the house" width="800" height="1000" loading="lazy"><img class="home-media-alt" src="https://images.unsplash.com/photo-1789593847377-a0452ab3f3c9?auto=format&fit=crop&w=800&h=1000&q=70" alt="" width="800" height="1000" loading="lazy"></div>
+            <div class="flex-column gap-4">
+              <span class="sub-title subtitle-on-light">Silvercrest Lake Estates</span>
+              <span class="home-name title-6 heading-on-light">Silvercrest Lake Residence</span>
+              <span class="body-s detail-on-light">2 beds · 2 baths · 1,550 sq ft</span>
+              <span class="body-m heading-on-light strong">$825,000</span>
+            </div>
+          </a>
+        </li>
+        <li class="home-card" data-type="condo" data-status="for-sale">
+          <a class="home-link" href="property.html">
+            <div class="home-media rounded-m"><span class="badge-2">For sale</span><img src="https://images.unsplash.com/photo-1761418022194-cd930509f60f?auto=format&fit=crop&w=800&h=1000&q=70" alt="Fairway Condo, apartment building with a fountain and palm trees" width="800" height="1000" loading="lazy"><img class="home-media-alt" src="https://images.unsplash.com/photo-1762529716272-b316f61502e7?auto=format&fit=crop&w=800&h=1000&q=70" alt="" width="800" height="1000" loading="lazy"></div>
+            <div class="flex-column gap-4">
+              <span class="sub-title subtitle-on-light">Fairway Drive area</span>
+              <span class="home-name title-6 heading-on-light">Fairway Condo</span>
+              <span class="body-s detail-on-light">1 bed · 1 bath · 700 sq ft</span>
+              <span class="body-m heading-on-light strong">$235,000</span>
+            </div>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <a class="btn-outline btn-arrow self-start" href="homes.html">See all homes with more filters</a>
+  </section>
+
+  <!-- ============ Neighborhoods ============ -->
+  <section id="neighborhoods" aria-labelledby="areas-title">
+    <div class="aerial boxed-l pad-tb-64">
+      <img class="aerial-img" src="images/miami-lakes-aerial.jpg" alt="Aerial view of a Miami Lakes lake surrounded by palm trees and family homes" width="1240" height="827" loading="lazy">
+      <div class="aerial-card card shadow-l pad-40 flex-column gap-16 reveal">
+        <p class="sub-title subtitle-on-light eyebrow-line">Neighborhoods</p>
+        <h2 id="areas-title" class="title-3 heading-on-light">In Miami Lakes, every street sells differently</h2>
+        <p class="body-m body-on-light">A lakefront home on Loch Lomond and a townhome near Main Street can be a few blocks apart and sell for very different prices. The agent who covers your neighborhood prices your home on what sold on your street, not on a zip code average.</p>
+        <a class="btn-solid btn-arrow self-start" href="#valuation">Ask what your home is worth</a>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ============ Agents ============ -->
+  <section id="agents" class="bg-dark-1 boxed-l pad-tb-96 flex-column gap-40 body-on-dark" aria-labelledby="agents-title">
+    <div class="section-head flex-column gap-16">
+      <div class="flex-row flex-align-center flex-wrap gap-16">
+        <ul class="avatar-stack" aria-hidden="true">
+          <li><img src="images/agent-daniel-reyes-avatar.jpg" alt="" width="48" height="48" loading="lazy"></li>
+          <li><img src="images/agent-priya-nair-avatar.jpg" alt="" width="48" height="48" loading="lazy"></li>
+          <li><img src="images/agent-marcus-bell-avatar.jpg" alt="" width="48" height="48" loading="lazy"></li>
+          <li><img src="images/agent-sofia-lindqvist-avatar.jpg" alt="" width="48" height="48" loading="lazy"></li>
+        </ul>
+        <p class="sub-title subtitle-on-dark">Our agents</p>
+      </div>
+      <h2 id="agents-title" class="title-3 heading-on-dark section-title">Four agents you can call or message directly</h2>
+      <p class="body-l">Each agent covers three neighborhoods and knows them street by street. No call center in between: they answer their own phone and WhatsApp.</p>
+    </div>
+
+    <ul class="agents gap-24">
+      <li class="agent flex-column gap-16">
+        <div class="agent-photo-wrap rounded-m"><img class="agent-photo" src="images/agent-daniel-reyes.jpg" alt="Portrait of Daniel Reyes" width="800" height="1000" loading="lazy"></div>
+        <div class="flex-column gap-4">
+          <h3 class="title-5 heading-on-dark">Daniel Reyes</h3>
+          <p class="body-s detail-on-dark">Senior agent</p>
+        </div>
+        <ul class="agent-areas flex-column gap-4 title-6 heading-on-dark use-heading-font" aria-label="Neighborhoods Daniel Reyes covers"><li>Main Street</li><li>Lake Martha</li><li>Lake Patricia</li></ul>
+        <div class="agent-actions">
+          <a class="btn-solid-on-dark" href="tel:+13055550101"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+          <a class="btn-outline-on-dark" href="https://wa.me/13055550111"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp</a>
+        </div>
+      </li>
+      <li class="agent flex-column gap-16">
+        <div class="agent-photo-wrap rounded-m"><img class="agent-photo" src="images/agent-priya-nair.jpg" alt="Portrait of Priya Nair" width="800" height="1000" loading="lazy"></div>
+        <div class="flex-column gap-4">
+          <h3 class="title-5 heading-on-dark">Priya Nair</h3>
+          <p class="body-s detail-on-dark">Senior agent</p>
+        </div>
+        <ul class="agent-areas flex-column gap-4 title-6 heading-on-dark use-heading-font" aria-label="Neighborhoods Priya Nair covers"><li>Loch Lomond</li><li>Lake Elizabeth</li><li>Lake Hilda</li></ul>
+        <div class="agent-actions">
+          <a class="btn-solid-on-dark" href="tel:+13055550102"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+          <a class="btn-outline-on-dark" href="https://wa.me/13055550112"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp</a>
+        </div>
+      </li>
+      <li class="agent flex-column gap-16">
+        <div class="agent-photo-wrap rounded-m"><img class="agent-photo" src="images/agent-marcus-bell.jpg" alt="Portrait of Marcus Bell" width="800" height="1000" loading="lazy"></div>
+        <div class="flex-column gap-4">
+          <h3 class="title-5 heading-on-dark">Marcus Bell</h3>
+          <p class="body-s detail-on-dark">Agent</p>
+        </div>
+        <ul class="agent-areas flex-column gap-4 title-6 heading-on-dark use-heading-font" aria-label="Neighborhoods Marcus Bell covers"><li>Satori</li><li>Lake Katherine</li><li>Graham West</li></ul>
+        <div class="agent-actions">
+          <a class="btn-solid-on-dark" href="tel:+13055550103"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+          <a class="btn-outline-on-dark" href="https://wa.me/13055550113"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp</a>
+        </div>
+      </li>
+      <li class="agent flex-column gap-16">
+        <div class="agent-photo-wrap rounded-m"><img class="agent-photo" src="images/agent-sofia-lindqvist.jpg" alt="Portrait of Sofia Lindqvist" width="800" height="1000" loading="lazy"></div>
+        <div class="flex-column gap-4">
+          <h3 class="title-5 heading-on-dark">Sofia Lindqvist</h3>
+          <p class="body-s detail-on-dark">Agent</p>
+        </div>
+        <ul class="agent-areas flex-column gap-4 title-6 heading-on-dark use-heading-font" aria-label="Neighborhoods Sofia Lindqvist covers"><li>Royal Oaks</li><li>Silvercrest Lake Estates</li><li>Fairway Drive area</li></ul>
+        <div class="agent-actions">
+          <a class="btn-solid-on-dark" href="tel:+13055550104"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+          <a class="btn-outline-on-dark" href="https://wa.me/13055550114"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp</a>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ============ Journal ============ -->
+  <section id="journal" class="bg-light-1 boxed-l pad-tb-96 flex-column gap-40" aria-labelledby="journal-title">
+    <div class="journal-head">
+      <div class="section-head flex-column gap-16">
+        <p class="sub-title subtitle-on-light eyebrow-line">Journal</p>
+        <h2 id="journal-title" class="title-3 heading-on-light section-title">Straight answers to the questions we hear most</h2>
+        <p class="body-m body-on-light">Short reads from our agents, from buying a first condo to choosing a neighborhood. <a class="text-link link-on-light" href="article.html">Start with home values <span class="arrow" aria-hidden="true">→</span></a></p>
+      </div>
+      <div class="carousel-controls flex-row gap-12">
+        <button class="carousel-btn" type="button" data-carousel-prev aria-controls="journal-track" aria-label="Previous articles">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="carousel-btn" type="button" data-carousel-next aria-controls="journal-track" aria-label="Next articles">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="flex-column gap-24" data-carousel>
+      <ul id="journal-track" class="journal gap-32" tabindex="0" aria-label="Journal articles. Use the left and right arrow keys to scroll.">
+        <li class="journal-card">
+          <a class="zoom-link" href="article.html">
+            <div class="zoom-media rounded-m"><img src="https://images.unsplash.com/photo-1560448205-d82bf18b9bcf?auto=format&fit=crop&w=900&h=600&q=70" alt="Two wicker armchairs on a sunny balcony" width="900" height="600" loading="lazy"></div>
+            <div class="flex-column gap-8">
+              <span class="sub-title subtitle-on-light">Buying</span>
+              <h3 class="title-5 heading-on-light">What to know before buying your first condo in Miami Lakes</h3>
+            </div>
+          </a>
+        </li>
+        <li class="journal-card">
+          <a class="zoom-link" href="article.html">
+            <div class="zoom-media rounded-m"><img src="https://images.unsplash.com/photo-1647579350437-ed3307900d0d?auto=format&fit=crop&w=900&h=600&q=70" alt="White house with a blue front door" width="900" height="600" loading="lazy"></div>
+            <div class="flex-column gap-8">
+              <span class="sub-title subtitle-on-light">Selling</span>
+              <h3 class="title-5 heading-on-light">Five things that influence the value of your home</h3>
+            </div>
+          </a>
+        </li>
+        <li class="journal-card">
+          <a class="zoom-link" href="article.html">
+            <div class="zoom-media rounded-m"><img src="https://images.unsplash.com/photo-1740479772665-a8e22c18ab62?auto=format&fit=crop&w=900&h=600&q=70" alt="A residential street lined with palm trees" width="900" height="600" loading="lazy"></div>
+            <div class="flex-column gap-8">
+              <span class="sub-title subtitle-on-light">Neighborhoods</span>
+              <h3 class="title-5 heading-on-light">Main Street or Royal Oaks: how to choose your neighborhood</h3>
+            </div>
+          </a>
+        </li>
+        <li class="journal-card">
+          <a class="zoom-link" href="article.html">
+            <div class="zoom-media rounded-m"><img src="images/miami-lakes-aerial.jpg" alt="Lakefront homes with private docks around a Miami Lakes lake" width="1240" height="827" loading="lazy"></div>
+            <div class="flex-column gap-8">
+              <span class="sub-title subtitle-on-light">Buying</span>
+              <h3 class="title-5 heading-on-light">Buying on the water: what to check before you fall for the view</h3>
+            </div>
+          </a>
+        </li>
+        <li class="journal-card">
+          <a class="zoom-link" href="article.html">
+            <div class="zoom-media rounded-m"><img src="images/three-lakes-homes.jpg" alt="Single-family homes along a canal in the Three Lakes area" width="900" height="600" loading="lazy"></div>
+            <div class="flex-column gap-8">
+              <span class="sub-title subtitle-on-light">Selling</span>
+              <h3 class="title-5 heading-on-light">Should you sell before or after you buy your next home?</h3>
+            </div>
+          </a>
+        </li>
+        <li class="journal-card">
+          <a class="zoom-link" href="article.html">
+            <div class="zoom-media rounded-m"><img src="images/larkline-office-plaza.jpg" alt="Two Larkline agents looking over a listing in their office" width="1536" height="1024" loading="lazy"></div>
+            <div class="flex-column gap-8">
+              <span class="sub-title subtitle-on-light">Selling</span>
+              <h3 class="title-5 heading-on-light">What happens in the first week after you list with us</h3>
+            </div>
+          </a>
+        </li>
+      </ul>
+      <div class="carousel-dots" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- ============ Town sign: full width, uncropped ============ -->
+  <figure class="town-band">
+    <img src="images/town-of-miami-lakes-sign.jpg" alt="The Town of Miami Lakes welcome sign under a palm tree" width="2478" height="728" loading="lazy">
+  </figure>
+
+  <!-- ============ Valuation ============ -->
+  <section id="valuation" class="bg-light-2 boxed-l pad-tb-96" aria-labelledby="valuation-title">
+    <div class="valuation">
+      <div class="valuation-copy flex-column gap-24">
+        <p class="sub-title subtitle-on-light eyebrow-line">For Miami Lakes homeowners</p>
+        <h2 id="valuation-title" class="title-3 heading-on-light">Find out what your home is worth</h2>
+        <p class="body-l body-on-light">Tell us where your home is. The agent who covers your neighborhood looks at it personally and calls you back with an honest price, based on what sold on your street.</p>
+        <p class="body-s detail-on-light">Prefer to talk first? Call the office on <a class="text-link link-on-light" href="tel:+13055550100">305-555-0100</a>.</p>
+      </div>
+
+      <div class="card shadow-m pad-40">
+        <form class="valuation-form flex-column gap-20" action="#valuation-sent" method="get" aria-label="Valuation request">
+          <div class="field-row gap-16">
+            <div class="field">
+              <label class="field-label" for="name">Full name</label>
+              <input class="input" id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+              <span class="field-error">Please tell us your name.</span>
+            </div>
+            <div class="field">
+              <label class="field-label" for="phone">Phone</label>
+              <input class="input" id="phone" name="phone" type="tel" autocomplete="tel" placeholder="305 555 0123" required>
+              <span class="field-error">We need a number to call you back.</span>
+            </div>
+          </div>
+          <div class="field">
+            <label class="field-label" for="street">Street in Miami Lakes <span class="field-hint">(no house number needed)</span></label>
+            <input class="input" id="street" name="street" type="text" placeholder="Turnberry Dr and Ardoch Pl" autocomplete="off" required>
+            <span class="field-error">Tell us the street so we know which agent to send.</span>
+          </div>
+          <div class="field">
+            <label class="field-label" for="type">Type of home</label>
+            <select class="input" id="type" name="type" required>
+              <option value="">Choose a type of home</option>
+              <option>Single-family home</option>
+              <option>Townhome</option>
+              <option>Condo</option>
+            </select>
+            <span class="field-error">Please choose a type of home.</span>
+          </div>
+          <div class="form-actions">
+            <button class="btn-solid btn-arrow" type="submit">Ask what your home is worth</button>
+          </div>
+          <p class="body-s detail-on-light">No obligation and no automated estimate. Prototype form: nothing is sent.</p>
+        </form>
+
+        <div id="valuation-sent" class="valuation-sent flex-column gap-20" role="status">
+          <img class="sent-mark" src="images/larkline-mark.svg" alt="" width="64" height="61">
+          <h3 class="title-4 heading-on-light">Thank you. Your request is with your neighborhood agent.</h3>
+          <p class="body-m body-on-light">They will call you to plan a short visit and walk through the numbers with you. Questions in the meantime? Call the office on <a class="text-link link-on-light" href="tel:+13055550100">305-555-0100</a>.</p>
+          <a class="text-link link-on-light" href="homes.html">While you wait, see what we've sold <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ Footer ============ -->
+<footer class="bg-dark-1 boxed-l pad-tb-80 flex-column gap-40 body-on-dark">
+  <img class="footer-logo" src="images/larkline-logo-light.svg" alt="Larkline Estates" width="1864" height="330" loading="lazy">
+  <div class="footer-grid gap-40">
+    <div class="flex-column gap-12">
+      <p class="sub-title detail-on-dark">Visit us</p>
+      <p class="body-m">Main Street<br>Miami Lakes, FL 33014</p>
+    </div>
+    <div class="flex-column gap-12">
+      <p class="sub-title detail-on-dark">Talk to us</p>
+      <a class="body-m plain-link heading-on-dark" href="tel:+13055550100">305-555-0100</a>
+      <a class="body-m plain-link heading-on-dark" href="mailto:hello@larkline.example">hello@larkline.example</a>
+    </div>
+    <div class="flex-column gap-12">
+      <p class="sub-title detail-on-dark">Explore</p>
+      <ul class="footer-list flex-column gap-8 body-m">
+        <li><a class="plain-link" href="homes.html">Homes</a></li>
+        <li><a class="plain-link" href="#neighborhoods">Neighborhoods</a></li>
+        <li><a class="plain-link" href="#agents">Agents</a></li>
+        <li><a class="plain-link" href="#journal">Journal</a></li>
+      </ul>
+    </div>
+    <div class="flex-column gap-16 flex-align-start">
+      <p class="sub-title detail-on-dark">Thinking of selling?</p>
+      <a class="btn-solid btn-arrow" href="#valuation">What's my home worth?</a>
+    </div>
+  </div>
+  <div class="footer-base pad-tb-24 flex-row flex-wrap flex-justify-between gap-16 body-s detail-on-dark">
+    <p>Larkline Estates sells homes in Miami Lakes. We don't handle rentals.</p>
+    <p>© 2026 Larkline Estates</p>
+  </div>
+</footer>
+
+<script>
+{
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- Count-up numbers ----------
+     The final value stays in the HTML. The script reads it, counts up to it once
+     when the stats are about 40% visible, and keeps prefix, suffix, separators and decimals. */
+  const parseNumber = (text) => {
+    const match = text.match(/^(\D*?)(\d[\d,]*)(\.\d+)?(\D*)$/);
+    if (!match) return null;
+    return {
+      prefix: match[1],
+      value: parseFloat((match[2] + (match[3] || '')).replace(/,/g, '')),
+      decimals: match[3] ? match[3].length - 1 : 0,
+      separators: match[2].includes(','),
+      suffix: match[4]
+    };
+  };
+  const formatNumber = (n, p) => {
+    const fixed = n.toFixed(p.decimals);
+    const [whole, dec] = fixed.split('.');
+    const grouped = p.separators ? whole.replace(/\B(?=(\d{3})+(?!\d))/g, ',') : whole;
+    return p.prefix + grouped + (dec ? '.' + dec : '') + p.suffix;
+  };
+  const easeOut = (t) => 1 - Math.pow(1 - t, 3);
+
+  const countGroups = document.querySelectorAll('[data-countup]');
+  countGroups.forEach((group) => {
+    const counters = [...group.querySelectorAll('.count')];
+    counters.forEach((el) => {
+      const finalText = el.textContent.trim();
+      const parsed = parseNumber(finalText);
+      if (!parsed) return;
+      el.dataset.final = finalText;
+      /* Screen readers get the final value, never the moving one */
+      const figure = el.closest('.stat-figure') || el;
+      figure.setAttribute('aria-label', figure.textContent.replace(/\s+/g, ' ').trim());
+      figure.setAttribute('role', 'text');
+      if (!reduceMotion) el.textContent = formatNumber(0, parsed);
+    });
+    if (reduceMotion) return;
+
+    const run = () => {
+      counters.forEach((el, index) => {
+        const parsed = parseNumber(el.dataset.final || '');
+        if (!parsed) return;
+        const duration = 1600;
+        const delay = index * 150;
+        let start = null;
+        const step = (now) => {
+          if (start === null) start = now + delay;
+          const t = Math.min(Math.max((now - start) / duration, 0), 1);
+          el.textContent = formatNumber(parsed.value * easeOut(t), parsed);
+          if (t < 1) requestAnimationFrame(step);
+          else el.textContent = el.dataset.final;
+        };
+        requestAnimationFrame(step);
+      });
+    };
+    /* In the hero the stats fade in first, so the count starts once they are on screen */
+    const startWhenShown = () => {
+      if (!group.classList.contains('rise')) return run();
+      const delay = parseFloat(getComputedStyle(group).animationDelay) * 1000 || 0;
+      const duration = parseFloat(getComputedStyle(group).animationDuration) * 1000 || 0;
+      const elapsed = performance.now();
+      setTimeout(run, Math.max(delay + duration * 0.5 - elapsed, 0));
+    };
+    const countObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) { startWhenShown(); countObserver.disconnect(); }
+      });
+    }, { threshold: 0.4 });
+    countObserver.observe(group);
+  });
+
+  /* ---------- Journal carousel ----------
+     Native horizontal scroll with snap points. The arrows move exactly one card plus the gap
+     and switch off at the start and the end. */
+  document.querySelectorAll('[data-carousel]').forEach((wrap) => {
+    const track = wrap.querySelector('.journal');
+    const section = wrap.closest('section');
+    const prev = section.querySelector('[data-carousel-prev]');
+    const next = section.querySelector('[data-carousel-next]');
+    const dotsBox = wrap.querySelector('.carousel-dots');
+    const cards = [...track.children];
+    const dots = cards.map(() => {
+      const dot = document.createElement('span');
+      dot.className = 'carousel-dot';
+      dotsBox.appendChild(dot);
+      return dot;
+    });
+
+    const stepSize = () => {
+      const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+      return cards[0].getBoundingClientRect().width + gap;
+    };
+    const update = () => {
+      const max = track.scrollWidth - track.clientWidth;
+      const x = Math.round(track.scrollLeft);
+      prev.disabled = x <= 1;
+      next.disabled = x >= max - 1;
+      const index = Math.min(Math.round(x / stepSize()), cards.length - 1);
+      const visible = Math.max(Math.round(track.clientWidth / stepSize()), 1);
+      dots.forEach((dot, i) => dot.classList.toggle('is-active', i >= index && i < index + visible));
+      dotsBox.hidden = max <= 1;
+    };
+    let target = null;                           /* remembers where quick repeated clicks are heading */
+    const go = (direction) => {
+      const step = stepSize();
+      const max = track.scrollWidth - track.clientWidth;
+      const from = target === null ? Math.round(track.scrollLeft / step) * step : target;
+      target = Math.min(Math.max(from + direction * step, 0), max);
+      track.scrollTo({ left: target, behavior: reduceMotion ? 'auto' : 'smooth' });
+    };
+    prev.addEventListener('click', () => go(-1));
+    next.addEventListener('click', () => go(1));
+
+    let settle;
+    track.addEventListener('scroll', () => {
+      requestAnimationFrame(update);
+      if (!('onscrollend' in window)) {        /* fallback when scrollend is not supported */
+        clearTimeout(settle);
+        settle = setTimeout(() => { target = null; update(); }, 120);
+      }
+    }, { passive: true });
+    track.addEventListener('scrollend', () => { target = null; update(); });
+    window.addEventListener('resize', update);
+    update();
+  });
+
+  /* ---------- Valuation form (prototype only) ---------- */
+  const form = document.querySelector('.valuation-form');
+  if (form) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (form.checkValidity()) location.hash = 'valuation-sent';
+    });
+  }
+}
+</script>
+</body>
+</html>
+
