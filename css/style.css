@@ -357,7 +357,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .badge-1,
 .badge-2,
 .badge-3,
-.badge-4 {
+.badge-4,
+.badge-5 {
   display: inline-block;
   padding: var(--size-4) var(--size-12);
   font-size: var(--body-size-s);
@@ -374,6 +375,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .badge-3 { background-color: var(--primary-dark-1); color: var(--primary-light-1); }
 /* On photos: Under contract */
 .badge-4 { background-color: var(--primary-brand-1); color: var(--primary-dark-1); }
+/* On dark sections: neighborhood tags on agent cards */
+.badge-5 { background-color: var(--primary-light-transparent-2); color: var(--primary-light-1); }
 
 /* ==========================================================================
    Project classes
@@ -909,6 +912,7 @@ button:hover > .arrow { transform: translateX(var(--size-4)); }
 .journal::-webkit-scrollbar { display: none; }
 .journal:focus-visible { outline-width: var(--size-2); outline-style: solid; outline-color: var(--primary-brand-1); outline-offset: var(--size-8); }
 .journal-card { scroll-snap-align: start; }
+.journal-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); list-style: none; }
 
 .carousel-controls { flex-shrink: 0; }
 .carousel-btn {
@@ -1349,9 +1353,14 @@ button:hover > .arrow { transform: translateX(var(--size-4)); }
    Responsive
    ========================================================================== */
 
+@media (max-width: 1024px) and (min-width: 721px) {
+  #filter-all:checked ~ .homes-grid .home-card:nth-child(n+10) { display: none; }
+}
+
 @media (max-width: 1024px) {
   .homes-grid,
   .archive-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .journal-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .agents { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .areas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1359,8 +1368,7 @@ button:hover > .arrow { transform: translateX(var(--size-4)); }
 
 @media (max-width: 900px) {
   .aerial { min-height: auto; }
-  .aerial-card { margin-top: var(--size-160); }
-  .aerial { align-items: flex-end; }
+  .aerial { min-height: calc(var(--size-160) * 4); }
   /* Mobile menu */
   .nav-toggle { display: inline-flex; }
   .site-nav {
@@ -1442,9 +1450,17 @@ button:hover > .arrow { transform: translateX(var(--size-4)); }
     overflow: visible;
     scroll-snap-type: none;
   }
-  .journal .zoom-link { flex-direction: row; align-items: center; }
-  .journal .zoom-media { flex: 0 0 38%; }
-  .journal .zoom-media img { aspect-ratio: 1 / 1; }
+  .journal-grid { grid-template-columns: minmax(0, 1fr); }
+  .journal .zoom-link,
+  .journal-grid .zoom-link { flex-direction: row; align-items: center; }
+  .journal .zoom-media,
+  .journal-grid .zoom-media { flex: 0 0 38%; }
+  .journal .zoom-media img,
+  .journal-grid .zoom-media img { aspect-ratio: 1 / 1; }
+
+  /* Home page shows three rows; the rest live on the archive pages */
+  .journal > li:nth-child(n+4),
+  #filter-all:checked ~ .homes-grid .home-card:nth-child(n+7) { display: none; }
 
   .hero-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
